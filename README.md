@@ -1,6 +1,6 @@
 # Titan_Stock_prediction_using_ml
 
-## 📖 Project Overview
+##  Project Overview
 This project predicts the **stock prices of Titan Company Limited** using different machine learning algorithms.  
 The dataset includes **Open, High, Low, Close, Adjusted Close, and Volume** values.  
 The primary objective is to forecast the **Adjusted Close price** based on historical stock data.
@@ -26,7 +26,7 @@ The primary objective is to forecast the **Adjusted Close price** based on histo
 
 ---
 
-## ⚙️ Methods Used
+##  Methods Used
 - **Exploratory Data Analysis (EDA)**
   - Histograms, heatmaps, and stock trend plots
 - **Data Preprocessing**
@@ -48,14 +48,14 @@ The primary objective is to forecast the **Adjusted Close price** based on histo
 
 ---
 
-## 🚀 Results
+##  Results
 - Compared multiple ML models for predicting Titan stock prices  
 - **Random Forest Regressor** and **Linear Regression** performed the best  
 - 
 
 ---
 
-## 📌 How to Run
+##  How to Run
 ```bash
 # Clone this repository
 git clone https://github.com/your-username/titan-stock-price-prediction.git
